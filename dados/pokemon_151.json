@@ -1,0 +1,1579 @@
+[
+  {
+    "numero": 1,
+    "nome": "bulbasaur",
+    "tipos": [
+      "grass",
+      "poison"
+    ],
+    "ataque": 49,
+    "defesa": 49,
+    "velocidade": 45
+  },
+  {
+    "numero": 2,
+    "nome": "ivysaur",
+    "tipos": [
+      "grass",
+      "poison"
+    ],
+    "ataque": 62,
+    "defesa": 63,
+    "velocidade": 60
+  },
+  {
+    "numero": 3,
+    "nome": "venusaur",
+    "tipos": [
+      "grass",
+      "poison"
+    ],
+    "ataque": 82,
+    "defesa": 83,
+    "velocidade": 80
+  },
+  {
+    "numero": 4,
+    "nome": "charmander",
+    "tipos": [
+      "fire"
+    ],
+    "ataque": 52,
+    "defesa": 43,
+    "velocidade": 65
+  },
+  {
+    "numero": 5,
+    "nome": "charmeleon",
+    "tipos": [
+      "fire"
+    ],
+    "ataque": 64,
+    "defesa": 58,
+    "velocidade": 80
+  },
+  {
+    "numero": 6,
+    "nome": "charizard",
+    "tipos": [
+      "fire",
+      "flying"
+    ],
+    "ataque": 84,
+    "defesa": 78,
+    "velocidade": 100
+  },
+  {
+    "numero": 7,
+    "nome": "squirtle",
+    "tipos": [
+      "water"
+    ],
+    "ataque": 48,
+    "defesa": 65,
+    "velocidade": 43
+  },
+  {
+    "numero": 8,
+    "nome": "wartortle",
+    "tipos": [
+      "water"
+    ],
+    "ataque": 63,
+    "defesa": 80,
+    "velocidade": 58
+  },
+  {
+    "numero": 9,
+    "nome": "blastoise",
+    "tipos": [
+      "water"
+    ],
+    "ataque": 83,
+    "defesa": 100,
+    "velocidade": 78
+  },
+  {
+    "numero": 10,
+    "nome": "caterpie",
+    "tipos": [
+      "bug"
+    ],
+    "ataque": 30,
+    "defesa": 35,
+    "velocidade": 45
+  },
+  {
+    "numero": 11,
+    "nome": "metapod",
+    "tipos": [
+      "bug"
+    ],
+    "ataque": 20,
+    "defesa": 55,
+    "velocidade": 30
+  },
+  {
+    "numero": 12,
+    "nome": "butterfree",
+    "tipos": [
+      "bug",
+      "flying"
+    ],
+    "ataque": 45,
+    "defesa": 50,
+    "velocidade": 70
+  },
+  {
+    "numero": 13,
+    "nome": "weedle",
+    "tipos": [
+      "bug",
+      "poison"
+    ],
+    "ataque": 35,
+    "defesa": 30,
+    "velocidade": 50
+  },
+  {
+    "numero": 14,
+    "nome": "kakuna",
+    "tipos": [
+      "bug",
+      "poison"
+    ],
+    "ataque": 25,
+    "defesa": 50,
+    "velocidade": 35
+  },
+  {
+    "numero": 15,
+    "nome": "beedrill",
+    "tipos": [
+      "bug",
+      "poison"
+    ],
+    "ataque": 90,
+    "defesa": 40,
+    "velocidade": 75
+  },
+  {
+    "numero": 16,
+    "nome": "pidgey",
+    "tipos": [
+      "normal",
+      "flying"
+    ],
+    "ataque": 45,
+    "defesa": 40,
+    "velocidade": 56
+  },
+  {
+    "numero": 17,
+    "nome": "pidgeotto",
+    "tipos": [
+      "normal",
+      "flying"
+    ],
+    "ataque": 60,
+    "defesa": 55,
+    "velocidade": 71
+  },
+  {
+    "numero": 18,
+    "nome": "pidgeot",
+    "tipos": [
+      "normal",
+      "flying"
+    ],
+    "ataque": 80,
+    "defesa": 75,
+    "velocidade": 101
+  },
+  {
+    "numero": 19,
+    "nome": "rattata",
+    "tipos": [
+      "normal"
+    ],
+    "ataque": 56,
+    "defesa": 35,
+    "velocidade": 72
+  },
+  {
+    "numero": 20,
+    "nome": "raticate",
+    "tipos": [
+      "normal"
+    ],
+    "ataque": 81,
+    "defesa": 60,
+    "velocidade": 97
+  },
+  {
+    "numero": 21,
+    "nome": "spearow",
+    "tipos": [
+      "normal",
+      "flying"
+    ],
+    "ataque": 60,
+    "defesa": 30,
+    "velocidade": 70
+  },
+  {
+    "numero": 22,
+    "nome": "fearow",
+    "tipos": [
+      "normal",
+      "flying"
+    ],
+    "ataque": 90,
+    "defesa": 65,
+    "velocidade": 100
+  },
+  {
+    "numero": 23,
+    "nome": "ekans",
+    "tipos": [
+      "poison"
+    ],
+    "ataque": 60,
+    "defesa": 44,
+    "velocidade": 55
+  },
+  {
+    "numero": 24,
+    "nome": "arbok",
+    "tipos": [
+      "poison"
+    ],
+    "ataque": 95,
+    "defesa": 69,
+    "velocidade": 80
+  },
+  {
+    "numero": 25,
+    "nome": "pikachu",
+    "tipos": [
+      "electric"
+    ],
+    "ataque": 55,
+    "defesa": 40,
+    "velocidade": 90
+  },
+  {
+    "numero": 26,
+    "nome": "raichu",
+    "tipos": [
+      "electric"
+    ],
+    "ataque": 90,
+    "defesa": 55,
+    "velocidade": 110
+  },
+  {
+    "numero": 27,
+    "nome": "sandshrew",
+    "tipos": [
+      "ground"
+    ],
+    "ataque": 75,
+    "defesa": 85,
+    "velocidade": 40
+  },
+  {
+    "numero": 28,
+    "nome": "sandslash",
+    "tipos": [
+      "ground"
+    ],
+    "ataque": 100,
+    "defesa": 110,
+    "velocidade": 65
+  },
+  {
+    "numero": 29,
+    "nome": "nidoran-f",
+    "tipos": [
+      "poison"
+    ],
+    "ataque": 47,
+    "defesa": 52,
+    "velocidade": 41
+  },
+  {
+    "numero": 30,
+    "nome": "nidorina",
+    "tipos": [
+      "poison"
+    ],
+    "ataque": 62,
+    "defesa": 67,
+    "velocidade": 56
+  },
+  {
+    "numero": 31,
+    "nome": "nidoqueen",
+    "tipos": [
+      "poison",
+      "ground"
+    ],
+    "ataque": 92,
+    "defesa": 87,
+    "velocidade": 76
+  },
+  {
+    "numero": 32,
+    "nome": "nidoran-m",
+    "tipos": [
+      "poison"
+    ],
+    "ataque": 57,
+    "defesa": 40,
+    "velocidade": 50
+  },
+  {
+    "numero": 33,
+    "nome": "nidorino",
+    "tipos": [
+      "poison"
+    ],
+    "ataque": 72,
+    "defesa": 57,
+    "velocidade": 65
+  },
+  {
+    "numero": 34,
+    "nome": "nidoking",
+    "tipos": [
+      "poison",
+      "ground"
+    ],
+    "ataque": 102,
+    "defesa": 77,
+    "velocidade": 85
+  },
+  {
+    "numero": 35,
+    "nome": "clefairy",
+    "tipos": [
+      "fairy"
+    ],
+    "ataque": 45,
+    "defesa": 48,
+    "velocidade": 35
+  },
+  {
+    "numero": 36,
+    "nome": "clefable",
+    "tipos": [
+      "fairy"
+    ],
+    "ataque": 70,
+    "defesa": 73,
+    "velocidade": 60
+  },
+  {
+    "numero": 37,
+    "nome": "vulpix",
+    "tipos": [
+      "fire"
+    ],
+    "ataque": 41,
+    "defesa": 40,
+    "velocidade": 65
+  },
+  {
+    "numero": 38,
+    "nome": "ninetales",
+    "tipos": [
+      "fire"
+    ],
+    "ataque": 76,
+    "defesa": 75,
+    "velocidade": 100
+  },
+  {
+    "numero": 39,
+    "nome": "jigglypuff",
+    "tipos": [
+      "normal",
+      "fairy"
+    ],
+    "ataque": 45,
+    "defesa": 20,
+    "velocidade": 20
+  },
+  {
+    "numero": 40,
+    "nome": "wigglytuff",
+    "tipos": [
+      "normal",
+      "fairy"
+    ],
+    "ataque": 70,
+    "defesa": 45,
+    "velocidade": 45
+  },
+  {
+    "numero": 41,
+    "nome": "zubat",
+    "tipos": [
+      "poison",
+      "flying"
+    ],
+    "ataque": 45,
+    "defesa": 35,
+    "velocidade": 55
+  },
+  {
+    "numero": 42,
+    "nome": "golbat",
+    "tipos": [
+      "poison",
+      "flying"
+    ],
+    "ataque": 80,
+    "defesa": 70,
+    "velocidade": 90
+  },
+  {
+    "numero": 43,
+    "nome": "oddish",
+    "tipos": [
+      "grass",
+      "poison"
+    ],
+    "ataque": 50,
+    "defesa": 55,
+    "velocidade": 30
+  },
+  {
+    "numero": 44,
+    "nome": "gloom",
+    "tipos": [
+      "grass",
+      "poison"
+    ],
+    "ataque": 65,
+    "defesa": 70,
+    "velocidade": 40
+  },
+  {
+    "numero": 45,
+    "nome": "vileplume",
+    "tipos": [
+      "grass",
+      "poison"
+    ],
+    "ataque": 80,
+    "defesa": 85,
+    "velocidade": 50
+  },
+  {
+    "numero": 46,
+    "nome": "paras",
+    "tipos": [
+      "bug",
+      "grass"
+    ],
+    "ataque": 70,
+    "defesa": 55,
+    "velocidade": 25
+  },
+  {
+    "numero": 47,
+    "nome": "parasect",
+    "tipos": [
+      "bug",
+      "grass"
+    ],
+    "ataque": 95,
+    "defesa": 80,
+    "velocidade": 30
+  },
+  {
+    "numero": 48,
+    "nome": "venonat",
+    "tipos": [
+      "bug",
+      "poison"
+    ],
+    "ataque": 55,
+    "defesa": 50,
+    "velocidade": 45
+  },
+  {
+    "numero": 49,
+    "nome": "venomoth",
+    "tipos": [
+      "bug",
+      "poison"
+    ],
+    "ataque": 65,
+    "defesa": 60,
+    "velocidade": 90
+  },
+  {
+    "numero": 50,
+    "nome": "diglett",
+    "tipos": [
+      "ground"
+    ],
+    "ataque": 55,
+    "defesa": 25,
+    "velocidade": 95
+  },
+  {
+    "numero": 51,
+    "nome": "dugtrio",
+    "tipos": [
+      "ground"
+    ],
+    "ataque": 100,
+    "defesa": 50,
+    "velocidade": 120
+  },
+  {
+    "numero": 52,
+    "nome": "meowth",
+    "tipos": [
+      "normal"
+    ],
+    "ataque": 45,
+    "defesa": 35,
+    "velocidade": 90
+  },
+  {
+    "numero": 53,
+    "nome": "persian",
+    "tipos": [
+      "normal"
+    ],
+    "ataque": 70,
+    "defesa": 60,
+    "velocidade": 115
+  },
+  {
+    "numero": 54,
+    "nome": "psyduck",
+    "tipos": [
+      "water"
+    ],
+    "ataque": 52,
+    "defesa": 48,
+    "velocidade": 55
+  },
+  {
+    "numero": 55,
+    "nome": "golduck",
+    "tipos": [
+      "water"
+    ],
+    "ataque": 82,
+    "defesa": 78,
+    "velocidade": 85
+  },
+  {
+    "numero": 56,
+    "nome": "mankey",
+    "tipos": [
+      "fighting"
+    ],
+    "ataque": 80,
+    "defesa": 35,
+    "velocidade": 70
+  },
+  {
+    "numero": 57,
+    "nome": "primeape",
+    "tipos": [
+      "fighting"
+    ],
+    "ataque": 105,
+    "defesa": 60,
+    "velocidade": 95
+  },
+  {
+    "numero": 58,
+    "nome": "growlithe",
+    "tipos": [
+      "fire"
+    ],
+    "ataque": 70,
+    "defesa": 45,
+    "velocidade": 60
+  },
+  {
+    "numero": 59,
+    "nome": "arcanine",
+    "tipos": [
+      "fire"
+    ],
+    "ataque": 110,
+    "defesa": 80,
+    "velocidade": 95
+  },
+  {
+    "numero": 60,
+    "nome": "poliwag",
+    "tipos": [
+      "water"
+    ],
+    "ataque": 50,
+    "defesa": 40,
+    "velocidade": 90
+  },
+  {
+    "numero": 61,
+    "nome": "poliwhirl",
+    "tipos": [
+      "water"
+    ],
+    "ataque": 65,
+    "defesa": 65,
+    "velocidade": 90
+  },
+  {
+    "numero": 62,
+    "nome": "poliwrath",
+    "tipos": [
+      "water",
+      "fighting"
+    ],
+    "ataque": 95,
+    "defesa": 95,
+    "velocidade": 70
+  },
+  {
+    "numero": 63,
+    "nome": "abra",
+    "tipos": [
+      "psychic"
+    ],
+    "ataque": 20,
+    "defesa": 15,
+    "velocidade": 90
+  },
+  {
+    "numero": 64,
+    "nome": "kadabra",
+    "tipos": [
+      "psychic"
+    ],
+    "ataque": 35,
+    "defesa": 30,
+    "velocidade": 105
+  },
+  {
+    "numero": 65,
+    "nome": "alakazam",
+    "tipos": [
+      "psychic"
+    ],
+    "ataque": 50,
+    "defesa": 45,
+    "velocidade": 120
+  },
+  {
+    "numero": 66,
+    "nome": "machop",
+    "tipos": [
+      "fighting"
+    ],
+    "ataque": 80,
+    "defesa": 50,
+    "velocidade": 35
+  },
+  {
+    "numero": 67,
+    "nome": "machoke",
+    "tipos": [
+      "fighting"
+    ],
+    "ataque": 100,
+    "defesa": 70,
+    "velocidade": 45
+  },
+  {
+    "numero": 68,
+    "nome": "machamp",
+    "tipos": [
+      "fighting"
+    ],
+    "ataque": 130,
+    "defesa": 80,
+    "velocidade": 55
+  },
+  {
+    "numero": 69,
+    "nome": "bellsprout",
+    "tipos": [
+      "grass",
+      "poison"
+    ],
+    "ataque": 75,
+    "defesa": 35,
+    "velocidade": 40
+  },
+  {
+    "numero": 70,
+    "nome": "weepinbell",
+    "tipos": [
+      "grass",
+      "poison"
+    ],
+    "ataque": 90,
+    "defesa": 50,
+    "velocidade": 55
+  },
+  {
+    "numero": 71,
+    "nome": "victreebel",
+    "tipos": [
+      "grass",
+      "poison"
+    ],
+    "ataque": 105,
+    "defesa": 65,
+    "velocidade": 70
+  },
+  {
+    "numero": 72,
+    "nome": "tentacool",
+    "tipos": [
+      "water",
+      "poison"
+    ],
+    "ataque": 40,
+    "defesa": 35,
+    "velocidade": 70
+  },
+  {
+    "numero": 73,
+    "nome": "tentacruel",
+    "tipos": [
+      "water",
+      "poison"
+    ],
+    "ataque": 70,
+    "defesa": 65,
+    "velocidade": 100
+  },
+  {
+    "numero": 74,
+    "nome": "geodude",
+    "tipos": [
+      "rock",
+      "ground"
+    ],
+    "ataque": 80,
+    "defesa": 100,
+    "velocidade": 20
+  },
+  {
+    "numero": 75,
+    "nome": "graveler",
+    "tipos": [
+      "rock",
+      "ground"
+    ],
+    "ataque": 95,
+    "defesa": 115,
+    "velocidade": 35
+  },
+  {
+    "numero": 76,
+    "nome": "golem",
+    "tipos": [
+      "rock",
+      "ground"
+    ],
+    "ataque": 120,
+    "defesa": 130,
+    "velocidade": 45
+  },
+  {
+    "numero": 77,
+    "nome": "ponyta",
+    "tipos": [
+      "fire"
+    ],
+    "ataque": 85,
+    "defesa": 55,
+    "velocidade": 90
+  },
+  {
+    "numero": 78,
+    "nome": "rapidash",
+    "tipos": [
+      "fire"
+    ],
+    "ataque": 100,
+    "defesa": 70,
+    "velocidade": 105
+  },
+  {
+    "numero": 79,
+    "nome": "slowpoke",
+    "tipos": [
+      "water",
+      "psychic"
+    ],
+    "ataque": 65,
+    "defesa": 65,
+    "velocidade": 15
+  },
+  {
+    "numero": 80,
+    "nome": "slowbro",
+    "tipos": [
+      "water",
+      "psychic"
+    ],
+    "ataque": 75,
+    "defesa": 110,
+    "velocidade": 30
+  },
+  {
+    "numero": 81,
+    "nome": "magnemite",
+    "tipos": [
+      "electric",
+      "steel"
+    ],
+    "ataque": 35,
+    "defesa": 70,
+    "velocidade": 45
+  },
+  {
+    "numero": 82,
+    "nome": "magneton",
+    "tipos": [
+      "electric",
+      "steel"
+    ],
+    "ataque": 60,
+    "defesa": 95,
+    "velocidade": 70
+  },
+  {
+    "numero": 83,
+    "nome": "farfetchd",
+    "tipos": [
+      "normal",
+      "flying"
+    ],
+    "ataque": 90,
+    "defesa": 55,
+    "velocidade": 60
+  },
+  {
+    "numero": 84,
+    "nome": "doduo",
+    "tipos": [
+      "normal",
+      "flying"
+    ],
+    "ataque": 85,
+    "defesa": 45,
+    "velocidade": 75
+  },
+  {
+    "numero": 85,
+    "nome": "dodrio",
+    "tipos": [
+      "normal",
+      "flying"
+    ],
+    "ataque": 110,
+    "defesa": 70,
+    "velocidade": 110
+  },
+  {
+    "numero": 86,
+    "nome": "seel",
+    "tipos": [
+      "water"
+    ],
+    "ataque": 45,
+    "defesa": 55,
+    "velocidade": 45
+  },
+  {
+    "numero": 87,
+    "nome": "dewgong",
+    "tipos": [
+      "water",
+      "ice"
+    ],
+    "ataque": 70,
+    "defesa": 80,
+    "velocidade": 70
+  },
+  {
+    "numero": 88,
+    "nome": "grimer",
+    "tipos": [
+      "poison"
+    ],
+    "ataque": 80,
+    "defesa": 50,
+    "velocidade": 25
+  },
+  {
+    "numero": 89,
+    "nome": "muk",
+    "tipos": [
+      "poison"
+    ],
+    "ataque": 105,
+    "defesa": 75,
+    "velocidade": 50
+  },
+  {
+    "numero": 90,
+    "nome": "shellder",
+    "tipos": [
+      "water"
+    ],
+    "ataque": 65,
+    "defesa": 100,
+    "velocidade": 40
+  },
+  {
+    "numero": 91,
+    "nome": "cloyster",
+    "tipos": [
+      "water",
+      "ice"
+    ],
+    "ataque": 95,
+    "defesa": 180,
+    "velocidade": 70
+  },
+  {
+    "numero": 92,
+    "nome": "gastly",
+    "tipos": [
+      "ghost",
+      "poison"
+    ],
+    "ataque": 35,
+    "defesa": 30,
+    "velocidade": 80
+  },
+  {
+    "numero": 93,
+    "nome": "haunter",
+    "tipos": [
+      "ghost",
+      "poison"
+    ],
+    "ataque": 50,
+    "defesa": 45,
+    "velocidade": 95
+  },
+  {
+    "numero": 94,
+    "nome": "gengar",
+    "tipos": [
+      "ghost",
+      "poison"
+    ],
+    "ataque": 65,
+    "defesa": 60,
+    "velocidade": 110
+  },
+  {
+    "numero": 95,
+    "nome": "onix",
+    "tipos": [
+      "rock",
+      "ground"
+    ],
+    "ataque": 45,
+    "defesa": 160,
+    "velocidade": 70
+  },
+  {
+    "numero": 96,
+    "nome": "drowzee",
+    "tipos": [
+      "psychic"
+    ],
+    "ataque": 48,
+    "defesa": 45,
+    "velocidade": 42
+  },
+  {
+    "numero": 97,
+    "nome": "hypno",
+    "tipos": [
+      "psychic"
+    ],
+    "ataque": 73,
+    "defesa": 70,
+    "velocidade": 67
+  },
+  {
+    "numero": 98,
+    "nome": "krabby",
+    "tipos": [
+      "water"
+    ],
+    "ataque": 105,
+    "defesa": 90,
+    "velocidade": 50
+  },
+  {
+    "numero": 99,
+    "nome": "kingler",
+    "tipos": [
+      "water"
+    ],
+    "ataque": 130,
+    "defesa": 115,
+    "velocidade": 75
+  },
+  {
+    "numero": 100,
+    "nome": "voltorb",
+    "tipos": [
+      "electric"
+    ],
+    "ataque": 30,
+    "defesa": 50,
+    "velocidade": 100
+  },
+  {
+    "numero": 101,
+    "nome": "electrode",
+    "tipos": [
+      "electric"
+    ],
+    "ataque": 50,
+    "defesa": 70,
+    "velocidade": 150
+  },
+  {
+    "numero": 102,
+    "nome": "exeggcute",
+    "tipos": [
+      "grass",
+      "psychic"
+    ],
+    "ataque": 40,
+    "defesa": 80,
+    "velocidade": 40
+  },
+  {
+    "numero": 103,
+    "nome": "exeggutor",
+    "tipos": [
+      "grass",
+      "psychic"
+    ],
+    "ataque": 95,
+    "defesa": 85,
+    "velocidade": 55
+  },
+  {
+    "numero": 104,
+    "nome": "cubone",
+    "tipos": [
+      "ground"
+    ],
+    "ataque": 50,
+    "defesa": 95,
+    "velocidade": 35
+  },
+  {
+    "numero": 105,
+    "nome": "marowak",
+    "tipos": [
+      "ground"
+    ],
+    "ataque": 80,
+    "defesa": 110,
+    "velocidade": 45
+  },
+  {
+    "numero": 106,
+    "nome": "hitmonlee",
+    "tipos": [
+      "fighting"
+    ],
+    "ataque": 120,
+    "defesa": 53,
+    "velocidade": 87
+  },
+  {
+    "numero": 107,
+    "nome": "hitmonchan",
+    "tipos": [
+      "fighting"
+    ],
+    "ataque": 105,
+    "defesa": 79,
+    "velocidade": 76
+  },
+  {
+    "numero": 108,
+    "nome": "lickitung",
+    "tipos": [
+      "normal"
+    ],
+    "ataque": 55,
+    "defesa": 75,
+    "velocidade": 30
+  },
+  {
+    "numero": 109,
+    "nome": "koffing",
+    "tipos": [
+      "poison"
+    ],
+    "ataque": 65,
+    "defesa": 95,
+    "velocidade": 35
+  },
+  {
+    "numero": 110,
+    "nome": "weezing",
+    "tipos": [
+      "poison"
+    ],
+    "ataque": 90,
+    "defesa": 120,
+    "velocidade": 60
+  },
+  {
+    "numero": 111,
+    "nome": "rhyhorn",
+    "tipos": [
+      "ground",
+      "rock"
+    ],
+    "ataque": 85,
+    "defesa": 95,
+    "velocidade": 25
+  },
+  {
+    "numero": 112,
+    "nome": "rhydon",
+    "tipos": [
+      "ground",
+      "rock"
+    ],
+    "ataque": 130,
+    "defesa": 120,
+    "velocidade": 40
+  },
+  {
+    "numero": 113,
+    "nome": "chansey",
+    "tipos": [
+      "normal"
+    ],
+    "ataque": 5,
+    "defesa": 5,
+    "velocidade": 50
+  },
+  {
+    "numero": 114,
+    "nome": "tangela",
+    "tipos": [
+      "grass"
+    ],
+    "ataque": 55,
+    "defesa": 115,
+    "velocidade": 60
+  },
+  {
+    "numero": 115,
+    "nome": "kangaskhan",
+    "tipos": [
+      "normal"
+    ],
+    "ataque": 95,
+    "defesa": 80,
+    "velocidade": 90
+  },
+  {
+    "numero": 116,
+    "nome": "horsea",
+    "tipos": [
+      "water"
+    ],
+    "ataque": 40,
+    "defesa": 70,
+    "velocidade": 60
+  },
+  {
+    "numero": 117,
+    "nome": "seadra",
+    "tipos": [
+      "water"
+    ],
+    "ataque": 65,
+    "defesa": 95,
+    "velocidade": 85
+  },
+  {
+    "numero": 118,
+    "nome": "goldeen",
+    "tipos": [
+      "water"
+    ],
+    "ataque": 67,
+    "defesa": 60,
+    "velocidade": 63
+  },
+  {
+    "numero": 119,
+    "nome": "seaking",
+    "tipos": [
+      "water"
+    ],
+    "ataque": 92,
+    "defesa": 65,
+    "velocidade": 68
+  },
+  {
+    "numero": 120,
+    "nome": "staryu",
+    "tipos": [
+      "water"
+    ],
+    "ataque": 45,
+    "defesa": 55,
+    "velocidade": 85
+  },
+  {
+    "numero": 121,
+    "nome": "starmie",
+    "tipos": [
+      "water",
+      "psychic"
+    ],
+    "ataque": 75,
+    "defesa": 85,
+    "velocidade": 115
+  },
+  {
+    "numero": 122,
+    "nome": "mr-mime",
+    "tipos": [
+      "psychic",
+      "fairy"
+    ],
+    "ataque": 45,
+    "defesa": 65,
+    "velocidade": 90
+  },
+  {
+    "numero": 123,
+    "nome": "scyther",
+    "tipos": [
+      "bug",
+      "flying"
+    ],
+    "ataque": 110,
+    "defesa": 80,
+    "velocidade": 105
+  },
+  {
+    "numero": 124,
+    "nome": "jynx",
+    "tipos": [
+      "ice",
+      "psychic"
+    ],
+    "ataque": 50,
+    "defesa": 35,
+    "velocidade": 95
+  },
+  {
+    "numero": 125,
+    "nome": "electabuzz",
+    "tipos": [
+      "electric"
+    ],
+    "ataque": 83,
+    "defesa": 57,
+    "velocidade": 105
+  },
+  {
+    "numero": 126,
+    "nome": "magmar",
+    "tipos": [
+      "fire"
+    ],
+    "ataque": 95,
+    "defesa": 57,
+    "velocidade": 93
+  },
+  {
+    "numero": 127,
+    "nome": "pinsir",
+    "tipos": [
+      "bug"
+    ],
+    "ataque": 125,
+    "defesa": 100,
+    "velocidade": 85
+  },
+  {
+    "numero": 128,
+    "nome": "tauros",
+    "tipos": [
+      "normal"
+    ],
+    "ataque": 100,
+    "defesa": 95,
+    "velocidade": 110
+  },
+  {
+    "numero": 129,
+    "nome": "magikarp",
+    "tipos": [
+      "water"
+    ],
+    "ataque": 10,
+    "defesa": 55,
+    "velocidade": 80
+  },
+  {
+    "numero": 130,
+    "nome": "gyarados",
+    "tipos": [
+      "water",
+      "flying"
+    ],
+    "ataque": 125,
+    "defesa": 79,
+    "velocidade": 81
+  },
+  {
+    "numero": 131,
+    "nome": "lapras",
+    "tipos": [
+      "water",
+      "ice"
+    ],
+    "ataque": 85,
+    "defesa": 80,
+    "velocidade": 60
+  },
+  {
+    "numero": 132,
+    "nome": "ditto",
+    "tipos": [
+      "normal"
+    ],
+    "ataque": 48,
+    "defesa": 48,
+    "velocidade": 48
+  },
+  {
+    "numero": 133,
+    "nome": "eevee",
+    "tipos": [
+      "normal"
+    ],
+    "ataque": 55,
+    "defesa": 50,
+    "velocidade": 55
+  },
+  {
+    "numero": 134,
+    "nome": "vaporeon",
+    "tipos": [
+      "water"
+    ],
+    "ataque": 65,
+    "defesa": 60,
+    "velocidade": 65
+  },
+  {
+    "numero": 135,
+    "nome": "jolteon",
+    "tipos": [
+      "electric"
+    ],
+    "ataque": 65,
+    "defesa": 60,
+    "velocidade": 130
+  },
+  {
+    "numero": 136,
+    "nome": "flareon",
+    "tipos": [
+      "fire"
+    ],
+    "ataque": 130,
+    "defesa": 60,
+    "velocidade": 65
+  },
+  {
+    "numero": 137,
+    "nome": "porygon",
+    "tipos": [
+      "normal"
+    ],
+    "ataque": 60,
+    "defesa": 70,
+    "velocidade": 40
+  },
+  {
+    "numero": 138,
+    "nome": "omanyte",
+    "tipos": [
+      "rock",
+      "water"
+    ],
+    "ataque": 40,
+    "defesa": 100,
+    "velocidade": 35
+  },
+  {
+    "numero": 139,
+    "nome": "omastar",
+    "tipos": [
+      "rock",
+      "water"
+    ],
+    "ataque": 60,
+    "defesa": 125,
+    "velocidade": 55
+  },
+  {
+    "numero": 140,
+    "nome": "kabuto",
+    "tipos": [
+      "rock",
+      "water"
+    ],
+    "ataque": 80,
+    "defesa": 90,
+    "velocidade": 55
+  },
+  {
+    "numero": 141,
+    "nome": "kabutops",
+    "tipos": [
+      "rock",
+      "water"
+    ],
+    "ataque": 115,
+    "defesa": 105,
+    "velocidade": 80
+  },
+  {
+    "numero": 142,
+    "nome": "aerodactyl",
+    "tipos": [
+      "rock",
+      "flying"
+    ],
+    "ataque": 105,
+    "defesa": 65,
+    "velocidade": 130
+  },
+  {
+    "numero": 143,
+    "nome": "snorlax",
+    "tipos": [
+      "normal"
+    ],
+    "ataque": 110,
+    "defesa": 65,
+    "velocidade": 30
+  },
+  {
+    "numero": 144,
+    "nome": "articuno",
+    "tipos": [
+      "ice",
+      "flying"
+    ],
+    "ataque": 85,
+    "defesa": 100,
+    "velocidade": 85
+  },
+  {
+    "numero": 145,
+    "nome": "zapdos",
+    "tipos": [
+      "electric",
+      "flying"
+    ],
+    "ataque": 90,
+    "defesa": 85,
+    "velocidade": 100
+  },
+  {
+    "numero": 146,
+    "nome": "moltres",
+    "tipos": [
+      "fire",
+      "flying"
+    ],
+    "ataque": 100,
+    "defesa": 90,
+    "velocidade": 90
+  },
+  {
+    "numero": 147,
+    "nome": "dratini",
+    "tipos": [
+      "dragon"
+    ],
+    "ataque": 64,
+    "defesa": 45,
+    "velocidade": 50
+  },
+  {
+    "numero": 148,
+    "nome": "dragonair",
+    "tipos": [
+      "dragon"
+    ],
+    "ataque": 84,
+    "defesa": 65,
+    "velocidade": 70
+  },
+  {
+    "numero": 149,
+    "nome": "dragonite",
+    "tipos": [
+      "dragon",
+      "flying"
+    ],
+    "ataque": 134,
+    "defesa": 95,
+    "velocidade": 80
+  },
+  {
+    "numero": 150,
+    "nome": "mewtwo",
+    "tipos": [
+      "psychic"
+    ],
+    "ataque": 110,
+    "defesa": 90,
+    "velocidade": 130
+  },
+  {
+    "numero": 151,
+    "nome": "mew",
+    "tipos": [
+      "psychic"
+    ],
+    "ataque": 100,
+    "defesa": 100,
+    "velocidade": 100
+  }
+]
